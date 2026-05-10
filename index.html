@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+  <title>Lavender | Calculator</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="calc-container">
+    <div class="calc-card">
+      <!-- Simple Header -->
+      <div class="calc-header">
+        <span class="header-icon"></span>
+        <span class="header-title">Lavender</span>
+      </div>
+
+      <!-- Display -->
+      <div class="calc-display">
+        <div class="calc-preview" id="calcPreview"></div>
+        <div class="calc-current" id="calcCurrent">0</div>
+      </div>
+
+      <!-- Memory Row -->
+      <div class="memory-bar">
+        <button class="mem-btn" data-mem="mc">mc</button>
+        <button class="mem-btn" data-mem="mr">mr</button>
+        <button class="mem-btn" data-mem="mplus">m+</button>
+        <button class="mem-btn" data-mem="mminus">m-</button>
+      </div>
+
+      <!-- Main Keypad -->
+      <div class="keypad">
+        <div class="key-row">
+          <button class="key key-special" data-cmd="clear">ac</button>
+          <button class="key key-special" data-cmd="sign">+/−</button>
+          <button class="key key-special" data-cmd="percent">%</button>
+          <button class="key key-op" data-op="/">÷</button>
+        </div>
+        <div class="key-row">
+          <button class="key key-num" data-num="7">7</button>
+          <button class="key key-num" data-num="8">8</button>
+          <button class="key key-num" data-num="9">9</button>
+          <button class="key key-op" data-op="*">×</button>
+        </div>
+        <div class="key-row">
+          <button class="key key-num" data-num="4">4</button>
+          <button class="key key-num" data-num="5">5</button>
+          <button class="key key-num" data-num="6">6</button>
+          <button class="key key-op" data-op="-">−</button>
+        </div>
+        <div class="key-row">
+          <button class="key key-num" data-num="1">1</button>
+          <button class="key key-num" data-num="2">2</button>
+          <button class="key key-num" data-num="3">3</button>
+          <button class="key key-op" data-op="+">+</button>
+        </div>
+        <div class="key-row">
+          <button class="key key-num zero" data-num="0">0</button>
+          <button class="key key-num" data-num=".">.</button>
+          <button class="key key-back" data-cmd="back">⌫</button>
+          <button class="key key-equal" data-cmd="equal">=</button>
+        </div>
+      </div>
+
+      <!-- Expandable Science Section -->
+      <button class="science-toggle" id="scienceToggle"> science mode</button>
+      <div class="science-panel" id="sciencePanel">
+        <div class="science-row">
+          <button class="key sci-key" data-func="sqrt">√</button>
+          <button class="key sci-key" data-func="square">x²</button>
+          <button class="key sci-key" data-func="cube">x³</button>
+          <button class="key sci-key" data-func="recip">1/x</button>
+        </div>
+        <div class="science-row">
+          <button class="key sci-key" data-func="sin">sin</button>
+          <button class="key sci-key" data-func="cos">cos</button>
+          <button class="key sci-key" data-func="tan">tan</button>
+          <button class="key sci-key" data-func="pi">π</button>
+        </div>
+        <div class="science-row">
+          <button class="key sci-key" data-func="log">log</button>
+          <button class="key sci-key" data-func="ln">ln</button>
+          <button class="key sci-key" data-func="fact">n!</button>
+          <button class="key sci-key" data-func="e">e</button>
+        </div>
+      </div>
+
+      <div class="calc-foot">soft & sweet</div>
+    </div>
+  </div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
